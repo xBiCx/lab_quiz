@@ -1,0 +1,71 @@
+/* มินิมอล, สีพื้นหลังอ่อน ตัวหนังสือสีเข้ม */
+body {
+    background: #f5f6fa;
+    color: #222;
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    padding: 32px;
+}
+
+h1, h2, h3 {
+    color: #222;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+p, label {
+    color: #333;
+    font-size: 1.05em;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+input, select, textarea {
+    font-family: inherit;
+    font-size: 1em;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    background: #fafafa;
+    color: #222;
+    margin-bottom: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background: #0066cc;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #004999;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 24px 0;
+}
